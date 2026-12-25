@@ -26,7 +26,7 @@ safe-outputs:
     max-patch-files: 1
 engine:
   id: copilot
-  copilot-sdk: true
+  copilot-sdk: 
 ---
 
 # Update GitHub Info
